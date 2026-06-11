@@ -1,4 +1,4 @@
-# LearnTrackYT
+# LearnFlow
 
 A production-ready YouTube Playlist Learning Tracker MERN Application enhanced with powerful AI capabilities to simplify, organize, and accelerate your learning experience.
 
@@ -6,7 +6,7 @@ A production-ready YouTube Playlist Learning Tracker MERN Application enhanced w
 
 ## ✨ Comprehensive Feature List
 
-LearnTrackYT goes beyond a simple bookmark manager. It is a full-fledged study application built to handle long courses spanning multiple videos.
+LearnFlow goes beyond a simple bookmark manager. It is a full-fledged study application built to handle long courses spanning multiple videos.
 
 ### 📚 Advanced Course & Playlist Management
 - **One-Click Playlist Import**: Fetch and load entire YouTube playlists instantly using a playlist ID (e.g., enter `demo-java` to load sample data without calling the YouTube API).
@@ -37,7 +37,7 @@ LearnTrackYT goes beyond a simple bookmark manager. It is a full-fledged study a
 
 ## �️ Technology Stack
 
-LearnTrackYT is built using the robust MERN stack, heavily utilizing modern libraries for an optimized user experience:
+LearnFlow is built using the robust MERN stack, heavily utilizing modern libraries for an optimized user experience:
 
 - **Frontend Core**: React 18, React Router DOM v7, Vite
 - **Styling & UI**: TailwindCSS v4, Framer Motion (animations), Recharts (analytics graphs), Lucide React (icons)
@@ -92,7 +92,7 @@ npm run dev
 
 ## 📱 Cross-Platform Android Build
 
-LearnTrackYT is configured with Capacitor to generate a native Android application directly from the web build.
+LearnFlow is configured with Capacitor to generate a native Android application directly from the web build.
 
 To generate your APK, execute these commands inside the `frontend` directory:
 ```powershell
